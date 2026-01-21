@@ -1,0 +1,246 @@
+/* - Mobile: 375px
+- Desktop: 1440px */
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@100..900&family=Young+Serif&display=swap');
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+ /* font-family: "Young Serif", serif; */
+ /* font-family: "Outfit", sans-serif; */
+
+:root{
+    --white: hsl(0, 0%, 100%);
+    --color1: hsl(30, 54%, 90%);
+    --color2: hsl(30, 18%, 87%);
+    --color3: hsl(30, 10%, 34%);
+    --color4: hsl(24, 5%, 18%);
+    --brown: hsl(14, 45%, 36%);
+    --rose: hsl(332, 51%, 32%);
+    --light-rose: hsl(330, 100%, 98%);
+
+}
+
+h1 , h2 {
+    font-family: "Young Serif", serif
+}
+
+h2{
+    
+    color: var(--brown);
+    font-weight: 300;
+    margin-bottom: 1rem;
+    font-size: 1.75rem;
+
+}
+
+p {
+    font-size: 16px;
+    font-family: "Outfit", sans-serif;
+    color: var(--color3);
+    line-height: 1.5;
+    font-weight: 400;
+}
+
+li{
+    color: var(--color3);
+    line-height: 1.75;
+}
+
+body{
+    background: var(--color1);
+    font-family: "Outfit", sans-serif;
+    
+}
+
+.container{
+    max-width: 43.75rem;
+    margin: 5rem auto ;
+    padding: 2.25rem ;
+    background: var(--white);
+    border-radius: 1.5rem;
+    overflow: hidden;
+}
+
+/* image section style */
+#image img{
+    width: 100%;
+    border-radius: 0.75rem ;
+}
+
+/* ---------------------- */
+
+/* header section style */
+
+#header{
+    padding: 1.5rem 0;
+}
+
+#header h1{
+    font-size: 2.50rem;
+    font-weight: 400;
+    color: var(--color4);
+    margin-bottom: 1rem;
+}
+
+/* ---------------------- */
+
+/* preparation section style */
+
+#preparation{
+    background: var(--light-rose);
+    padding: 1.5rem;
+    border-radius: 0.75rem;
+}
+
+#preparation h3{
+    font-size: 1.5rem;
+    color: var(--rose);
+    font-family: "Outfit", sans-serif;
+    font-weight: 500;
+    margin-bottom: 1rem;
+}
+
+
+#preparation ul li{
+
+    padding-inline-start: 1.75rem;
+    margin-left: 1.75rem;
+    
+}
+
+#preparation ul li::marker{
+    color: var(--rose);
+}
+
+
+/* ---------------------- */
+
+/* ingredients section style */
+
+#ingredients{
+    padding: 1.5rem 0;
+    border-bottom: 1px solid var(--color2);
+}
+
+
+
+#ingredients ul li{
+    margin-left: 2rem;
+    padding-inline-start: 0.75rem;
+
+}
+
+#ingredients ul li::marker{
+    color: var(--brown);
+}
+
+/* ---------------------- */
+
+/* Instructions section style */
+
+#Instructions{
+    padding: 1.5rem 0;
+    border-bottom: 1px solid var(--color2);
+}
+
+
+#Instructions ol{
+    color: var(--color3);
+    padding-inline-start: 20px;
+}
+
+#Instructions ol li {
+    
+    
+    margin: .75rem 0;
+    line-height: 1.5;
+    padding-inline-start: 20px;
+}
+
+#Instructions ol li::marker{
+    color: var(--brown);
+    font-weight: bold;
+}
+
+    
+/* ---------------------- */
+
+/* nutrition section style  */
+
+#nutrition{
+    padding: 1.5rem 0 0;
+}
+
+
+#nutrition ul li{
+    color: var(--color3);
+    list-style: none;
+    border-bottom: 1px solid var(--color2);
+    padding-bottom: 1rem;
+    margin-top: 1rem;
+    position: relative;
+    padding-left: 2.75rem;
+    
+}
+
+#nutrition ul li:last-child{
+    border-bottom: none;
+    padding-bottom: 0;
+}
+
+#nutrition ul li strong{
+    position: absolute;
+    color: var(--brown);
+    left: 20.75rem;
+}
+
+/* footer  */
+
+.attribution{
+    text-align: center;
+}
+
+/* ---------------------- */
+
+@media (max-width:375px){
+
+    .container{
+    max-width: 100%;
+    margin: 0 ;
+    border-radius: 0;
+}
+
+    p{
+        font-size: 15px;
+    }
+    .container #image {
+    margin: -2.25rem -2.25rem 1.5rem -2.25rem;  
+}
+
+    #image img{
+    /* width: 100%; */
+    border-radius: 0 ;
+}
+
+    #header h1{
+    font-size: 2rem;
+    line-height: 1;
+}
+
+    #nutrition ul li{
+    padding-left: 2rem;
+}
+
+    #nutrition ul li strong{
+    left: 10rem;
+}
+
+    .attribution{
+    display: none;
+}
+}
+
+/* END */
